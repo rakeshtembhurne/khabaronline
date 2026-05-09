@@ -5,6 +5,15 @@ description: News scraping, AI rewriting, and publishing to Blogger workflow. Us
 
 # KhabarOnline - News Scraping & Rewriting
 
+## Setup
+
+Run once before first use:
+```bash
+cd {skill_dir} && bun install
+```
+
+## Overview
+
 This skill automates the workflow of:
 1. Fetching news articles from Times of India (using `khabar` CLI)
 2. Presenting article list to user for selection
@@ -15,17 +24,18 @@ This skill automates the workflow of:
 ## Skill Location
 
 ```
-{skill_dir}/khabaronline/
+{skill_dir}/
+├── SKILL.md       # This file
 ├── khabar.ts      # Main CLI
 ├── khabar.test.ts # Tests (70 tests)
 ├── package.json   # Dependencies
-└── ...
+└── bun.lockb      # Lock file
 ```
 
 ## Quick Start
 
 ```bash
-cd {skill_dir}/khabaronline
+cd {skill_dir}
 
 # Show help
 bun run khabar.ts help
@@ -65,7 +75,7 @@ bun run khabar.ts get Technology 0
 ### Step 1: List Articles
 
 ```bash
-cd {skill_dir}/khabaronline
+cd {skill_dir}
 bun run khabar.ts list Technology
 ```
 
@@ -81,7 +91,7 @@ Select an article to rewrite (number or URL):
 ### Step 3: Fetch Article Content
 
 ```bash
-cd {skill_dir}/khabaronline
+cd {skill_dir}
 
 # Using quick fetch
 bun run khabar.ts get Technology 0
@@ -125,7 +135,7 @@ Content:
 ## Testing
 
 ```bash
-cd {skill_dir}/khabaronline
+cd {skill_dir}
 
 # Run all tests
 bun test
@@ -141,7 +151,7 @@ bun test khabar.test.ts
 
 Install:
 ```bash
-cd {skill_dir}/khabaronline
+cd {skill_dir}
 bun install
 ```
 
