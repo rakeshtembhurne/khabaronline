@@ -1,0 +1,16 @@
+{
+  "name": "khabar",
+  "version": "1.0.0",
+  "description": "CLI tool to fetch news articles from Times of India",
+  "type": "module",
+  "scripts": {
+    "start": "bun run khabar.ts",
+    "help": "bun run khabar.ts help"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12"
+  }
+}
