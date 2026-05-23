@@ -1,5 +1,5 @@
 ---
-name: khabaronline
+name: khabar
 description: News scraping, AI rewriting, and publishing to Blogger workflow. Use when the user wants to scrape news from Times of India, rewrite articles with AI, and publish to their Blogger blog. Also triggers for "scrape news", "rewrite article", "publish to blogger", "khabar", "news automation", or any mention of their khabaronline blog. Works with any AI agent (Hermes, OpenClaw, Claude, Pi, etc.) that has built-in AI access.
 ---
 
